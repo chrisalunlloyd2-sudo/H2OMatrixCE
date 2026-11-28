@@ -5,6 +5,7 @@ app = Flask(__name__)
 
 @app.route('/webhook', methods=['POST'])
 def webhook():
+    """Webhook (function)."""
     data = request.json
     if data and 'text' in data:
         # Trigger agy command with the text received from the network
