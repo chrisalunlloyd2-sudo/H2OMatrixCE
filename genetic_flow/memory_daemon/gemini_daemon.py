@@ -39,6 +39,7 @@ async def handle_connection(reader, writer):
         pass
 
 async def main():
+    """Main (function)."""
     if os.path.exists(SOCKET_PATH):
         os.remove(SOCKET_PATH)
 
