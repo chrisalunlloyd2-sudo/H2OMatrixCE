@@ -5,12 +5,17 @@ import json
 class CESubstrateSimulator:
     """Simulates a remote Windows CE device for local testing and pedagogy."""
     def __init__(self, device_id="PocketPC_Sim_01"):
+        """Init.
+
+        Args: device_id.
+        """
         self.device_id = device_id
         self.ip = f"192.168.1.{random.randint(2, 254)}"
         self.status = "CONNECTED"
         print(f"📟 [CE SIMULATOR] Device '{self.device_id}' active at {self.ip}")
 
     def get_status(self):
+        """Get status (function)."""
         return {
             "device_id": self.device_id,
             "ip": self.ip,
